@@ -1,0 +1,16 @@
+{
+  "name": "template-node-hapi",
+  "version": "0.0.0",
+  "description": "Node.js application that utilises a Hapi.js server. Configurable as a frontend or backend microservice.",
+  "main": "app/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rtasalem/template-node-hapi.git"
+  },
+  "author": "Rana Salem (https://www.ranasalem.io)",
+  "license": "MIT",
+  "homepage": "https://github.com/rtasalem/template-node-hapi#readme"
+}
