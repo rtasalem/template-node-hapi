@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "description": "Node.js application that utilises a Hapi.js server. Configurable as a frontend or backend microservice.",
   "main": "app/index.js",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -12,5 +13,10 @@
   },
   "author": "Rana Salem (https://www.ranasalem.io)",
   "license": "MIT",
-  "homepage": "https://github.com/rtasalem/template-node-hapi#readme"
+  "homepage": "https://github.com/rtasalem/template-node-hapi#readme",
+  "dependencies": {
+    "@hapi/hapi": "21.4.3",
+    "@hapi/inert": "7.1.0",
+    "@hapi/scooter": "7.0.0"
+  }
 }
